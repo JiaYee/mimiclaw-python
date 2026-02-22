@@ -1,3 +1,5 @@
+<img width="1181" height="336" alt="image" src="https://github.com/user-attachments/assets/ca8b8550-846b-446a-8161-af586391a8b6" />
+
 # Mimiclaw Python
 
 Python port of the Mimiclaw ESP32-S3 AI agent. A personal AI assistant with tool use (web search, file ops, cron scheduling) that runs in the terminal and optionally via WebSocket.
